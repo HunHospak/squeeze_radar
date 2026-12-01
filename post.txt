@@ -1,6 +1,6 @@
-Squeeze radar — 2026-11-27
+Squeeze radar — 2026-11-30
 Highest short-selling pressure:
-  B  squeeze 98.8/100  (short vol 86.4%)
-  ABNB  squeeze 97.4/100  (short vol 87.6%)
-  DFCF  squeeze 97.1/100  (short vol 82.5%)
+  IWF  squeeze 98.2/100  (short vol 82.1%)
+  XLF  squeeze 98.1/100  (short vol 80.6%)
+  SHYG  squeeze 97.0/100  (short vol 84.2%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
