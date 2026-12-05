@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-03
+Squeeze radar — 2026-12-04
 Highest short-selling pressure:
-  CGGE  squeeze 99.1/100  (short vol 99.1%)
-  CGDG  squeeze 98.8/100  (short vol 97.3%)
-  JAAA  squeeze 97.8/100  (short vol 83.0%)
+  GOVI  squeeze 99.2/100  (short vol 99.6%)
+  SPYM  squeeze 98.6/100  (short vol 84.2%)
+  PDBC  squeeze 98.4/100  (short vol 83.3%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
