@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-04
+Squeeze radar — 2026-12-07
 Highest short-selling pressure:
-  GOVI  squeeze 99.2/100  (short vol 99.6%)
-  SPYM  squeeze 98.6/100  (short vol 84.2%)
-  PDBC  squeeze 98.4/100  (short vol 83.3%)
+  VGK  squeeze 98.6/100  (short vol 95.8%)
+  RZLV  squeeze 98.2/100  (short vol 82.1%)
+  IXUS  squeeze 97.9/100  (short vol 85.7%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
