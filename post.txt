@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-07
+Squeeze radar — 2026-12-08
 Highest short-selling pressure:
-  VGK  squeeze 98.6/100  (short vol 95.8%)
-  RZLV  squeeze 98.2/100  (short vol 82.1%)
-  IXUS  squeeze 97.9/100  (short vol 85.7%)
+  GDDY  squeeze 98.8/100  (short vol 91.4%)
+  CNI  squeeze 98.5/100  (short vol 98.2%)
+  ANGL  squeeze 98.0/100  (short vol 92.2%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
