@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-09
+Squeeze radar — 2026-12-10
 Highest short-selling pressure:
-  EWU  squeeze 99.0/100  (short vol 97.9%)
-  WOOF  squeeze 98.4/100  (short vol 83.8%)
-  JHCR  squeeze 98.1/100  (short vol 97.1%)
+  BWX  squeeze 98.2/100  (short vol 93.0%)
+  IEZ  squeeze 98.1/100  (short vol 98.0%)
+  ENHV  squeeze 97.8/100  (short vol 99.4%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
