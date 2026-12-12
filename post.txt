@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-10
+Squeeze radar — 2026-12-11
 Highest short-selling pressure:
-  BWX  squeeze 98.2/100  (short vol 93.0%)
-  IEZ  squeeze 98.1/100  (short vol 98.0%)
-  ENHV  squeeze 97.8/100  (short vol 99.4%)
+  BIL  squeeze 97.2/100  (short vol 77.7%)
+  UBND  squeeze 97.1/100  (short vol 87.9%)
+  CNP  squeeze 96.5/100  (short vol 86.2%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
