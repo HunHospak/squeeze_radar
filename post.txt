@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-11
+Squeeze radar — 2026-12-14
 Highest short-selling pressure:
-  BIL  squeeze 97.2/100  (short vol 77.7%)
-  UBND  squeeze 97.1/100  (short vol 87.9%)
-  CNP  squeeze 96.5/100  (short vol 86.2%)
+  CVE  squeeze 98.6/100  (short vol 88.8%)
+  PLBY  squeeze 98.3/100  (short vol 80.7%)
+  DBMF  squeeze 98.2/100  (short vol 93.3%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
