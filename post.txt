@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-15
+Squeeze radar — 2026-12-16
 Highest short-selling pressure:
-  JNK  squeeze 98.9/100  (short vol 96.1%)
-  KRE  squeeze 98.1/100  (short vol 82.7%)
-  SCHF  squeeze 98.0/100  (short vol 80.1%)
+  SPHQ  squeeze 99.5/100  (short vol 96.8%)
+  USIG  squeeze 98.5/100  (short vol 88.9%)
+  ALLO  squeeze 98.3/100  (short vol 87.6%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
