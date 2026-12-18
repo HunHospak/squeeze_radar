@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-16
+Squeeze radar — 2026-12-17
 Highest short-selling pressure:
-  SPHQ  squeeze 99.5/100  (short vol 96.8%)
-  USIG  squeeze 98.5/100  (short vol 88.9%)
-  ALLO  squeeze 98.3/100  (short vol 87.6%)
+  JLCO  squeeze 99.5/100  (short vol 100.0%)
+  IGIB  squeeze 99.0/100  (short vol 91.3%)
+  ALLO  squeeze 97.7/100  (short vol 80.8%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
