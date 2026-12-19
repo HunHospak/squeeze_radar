@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-17
+Squeeze radar — 2026-12-18
 Highest short-selling pressure:
-  JLCO  squeeze 99.5/100  (short vol 100.0%)
-  IGIB  squeeze 99.0/100  (short vol 91.3%)
-  ALLO  squeeze 97.7/100  (short vol 80.8%)
+  XLRE  squeeze 97.9/100  (short vol 89.2%)
+  AUR  squeeze 97.6/100  (short vol 79.5%)
+  SVM  squeeze 97.4/100  (short vol 85.6%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
