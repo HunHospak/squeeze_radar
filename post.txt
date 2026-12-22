@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-18
+Squeeze radar — 2026-12-21
 Highest short-selling pressure:
-  XLRE  squeeze 97.9/100  (short vol 89.2%)
-  AUR  squeeze 97.6/100  (short vol 79.5%)
-  SVM  squeeze 97.4/100  (short vol 85.6%)
+  QSR  squeeze 99.6/100  (short vol 98.9%)
+  FELC  squeeze 98.9/100  (short vol 96.4%)
+  SPTL  squeeze 98.7/100  (short vol 88.2%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
