@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-21
+Squeeze radar — 2026-12-22
 Highest short-selling pressure:
-  QSR  squeeze 99.6/100  (short vol 98.9%)
-  FELC  squeeze 98.9/100  (short vol 96.4%)
-  SPTL  squeeze 98.7/100  (short vol 88.2%)
+  DJT  squeeze 98.0/100  (short vol 80.1%)
+  SCHF  squeeze 97.9/100  (short vol 80.8%)
+  FTGC  squeeze 97.7/100  (short vol 83.8%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
