@@ -1,6 +1,6 @@
-Squeeze radar — 2026-12-24
+Squeeze radar — 2026-12-28
 Highest short-selling pressure:
-  BEP  squeeze 99.2/100  (short vol 95.0%)
-  SKYD  squeeze 98.1/100  (short vol 87.6%)
-  EUFN  squeeze 97.4/100  (short vol 90.8%)
+  SRFM  squeeze 97.8/100  (short vol 79.6%)
+  UNG  squeeze 97.8/100  (short vol 77.5%)
+  SPDW  squeeze 97.5/100  (short vol 82.3%)
 From FINRA regulatory data · not investment advice · arkenlabs.eu
